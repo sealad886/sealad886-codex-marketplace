@@ -32,7 +32,7 @@ discoverable in Codex, GitHub Copilot, and Claude Code.
 
 Give agents a full headless browser with 46 MCP tools, managed server and browser setup, isolated sessions, screenshots, structured extraction, uploads, and downloads. Runs locally on macOS and Linux, or connects to an existing Camofox service.
 
-**Release:** `0.1.2` · [Setup and usage](plugins/camofox-mcp/README.md) · [Runtime source](https://github.com/sealad886/camofox-mcp)
+**Release:** `0.1.3` · [Setup and usage](plugins/camofox-mcp/README.md) · [Runtime source](https://github.com/sealad886/camofox-mcp)
 
 ### [Project Delivery](plugins/project-delivery/README.md)
 
