@@ -44,6 +44,13 @@ The standalone workflow plugins each expose one skill: [Iterating PR Bot Fixes](
 skill and a standard-library Python helper. Its guide covers portable local
 receipts, macOS process attachment, and the optional Codex callback.
 
+[2D Game Design](plugins/2d-game-design/README.md) ships engine-neutral
+playtest analysis and local browser export tools. Keep the CSV contract and
+runtime assets under its skill tree, and use the [tool guide](plugins/2d-game-design/skills/2d-game-design/references/tools.md)
+to document extension points. Run `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python
+-m unittest discover -s tests -p 'test_2d_game_design.py' -v` when changing
+these tools.
+
 ## Camofox Browser source ownership
 
 [Camofox Browser](plugins/camofox-mcp/README.md) is maintained in

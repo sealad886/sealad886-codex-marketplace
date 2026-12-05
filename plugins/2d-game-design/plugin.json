@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "2d-game-design",
-  "version": "0.1.0",
-  "description": "Design and playtest original 2D games, then evaluate launch and monetization fit for CrazyGames, Poki, GameDistribution, itch.io, and Steam.",
+  "version": "0.2.0",
+  "description": "Design and playtest original 2D games with portable tools. Check browser builds and evaluate launch and monetization across game platforms.",
   "author": {
     "name": "Andrew M. Cox",
     "url": "https://github.com/sealad886"
@@ -23,12 +23,12 @@
       "interface": {
         "displayName": "2D Game Design",
         "shortDescription": "Design, test, and launch",
-        "longDescription": "Turn a 2D game idea or playable build into design decisions you can test. Review controls, onboarding, challenge, and performance, then evaluate CrazyGames launch readiness and compare ads, licensing, and direct sales across five platforms.",
+        "longDescription": "Work with your game's existing engine and test tools. Compare playtest observations across builds and variants, inspect HTML exports, and play local builds in a resizable iframe. Use platform guides for CrazyGames, Poki, GameDistribution, itch.io, and Steam.",
         "developerName": "Andrew M. Cox",
         "category": "Developer Tools",
         "capabilities": ["Interactive", "Read"],
         "defaultPrompt": [
-          "Turn my 2D game concept into a core loop, a playable slice, and a first-session playtest.",
+          "Use my game's current engine to plan a playable slice and compare two playtest variants.",
           "Audit this build for CrazyGames Basic Launch and tell me what evidence is missing.",
           "Compare CrazyGames, Poki, GameDistribution, itch.io, and Steam for my game's build and revenue model."
         ],

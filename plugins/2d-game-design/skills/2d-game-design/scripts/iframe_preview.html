@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2D game preview</title>
+<style>
+  :root { color-scheme: light dark; font: 1rem system-ui, sans-serif; }
+  body { margin: 1rem; }
+  form { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-block: 1rem; }
+  label { display: grid; gap: .25rem; }
+  input { width: 7rem; }
+  input, button { font: inherit; padding: .4rem; }
+  iframe { display: block; border: 0; outline: 1px solid GrayText; }
+</style>
+<main>
+  <h1>2D game preview</h1>
+  <form>
+    <label>Width (px) <input id="width" type="number" min="1" value="$width" required></label>
+    <label>Height (px) <input id="height" type="number" min="1" value="$height" required></label>
+    <button type="submit">Resize frame</button>
+  </form>
+  <iframe title="Game under test" src="$url" width="$width" height="$height" allow="gamepad; fullscreen"></iframe>
+</main>
+<script>
+  const frame = document.querySelector("iframe");
+  const width = document.getElementById("width");
+  const height = document.getElementById("height");
+  document.querySelector("form").addEventListener("submit", event => {
+    event.preventDefault();
+    frame.width = width.valueAsNumber;
+    frame.height = height.valueAsNumber;
+  });
+</script>

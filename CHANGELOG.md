@@ -3,6 +3,20 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## 2D Game Design 0.2.0 - 2026-12-05
+
+### Added
+
+- A playtest CSV contract and command to summarize custom scenarios by build,
+  variant, test conditions, and evidence source.
+- Local web export inventory and a resizable iframe preview for existing game
+  servers.
+
+### Changed
+
+- Route design, tuning, and QA work through the game's existing engine and
+  test tools. Keep platform-specific verification with the selected host.
+
 ## Marketplace 0.2.5 - 2026-12-05
 
 ### Changed

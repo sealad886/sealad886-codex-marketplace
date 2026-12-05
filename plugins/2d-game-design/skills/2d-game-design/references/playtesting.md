@@ -22,6 +22,8 @@ Use the host's native reports where suitable. Add only permitted, necessary even
 
 Report numerators, denominators, cohort maturity, build, window, and filters. For sparse samples, show individual times or a range alongside counts. Define the minimum improvement that would justify the change, and set experiment duration or sample size before starting. If assignment is randomized, keep it consistent across repeat plays, check the split, and report uncertainty and the guardrail. Compare sequential builds descriptively where traffic, placements, or dates differ. [Kohavi et al., controlled web experiments](https://ai.stanford.edu/~ronnyk/GuideControlledExperiments.pdf)
 
+Use the [playtest CSV and `summarize` tool](tools.md#playtest-csv) to compute counts and medians from manual observations or an engine's test output. Capture a trial for each agreed scenario, variant, and set of test conditions. Keep human participant observations, scripted checks, and modeled results in separate cohorts.
+
 ## Example diagnosis
 
 Suppose a 2D platformer attracts clicks and loads successfully, but a large share of sessions ends at the first moving platform. Observe a cold touch session and a cold keyboard session. If touch players see the landing too late because the camera follows behind and their thumb covers the right edge, try one change to camera framing or control placement. Compare progress past that obstacle on the same input type and check that accidental actions elsewhere did not increase. If the issue occurs only during frame drops, profile that scene before changing level geometry. If a rewarded continue is proposed, first test a complete normal retry path and check that losing this early never depends on a reward.

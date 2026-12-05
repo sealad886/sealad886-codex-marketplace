@@ -1,4 +1,4 @@
 interface:
   display_name: "2D Game Design"
   short_description: "Design, test, and launch 2D games"
-  default_prompt: "Use $2d-game-design:2d-game-design to turn this game concept or build into a focused design review, playtest plan, or launch decision with evidence."
+  default_prompt: "Use $2d-game-design:2d-game-design to design a playable slice, compare playtest observations, or audit this build using its existing engine and run instructions."
