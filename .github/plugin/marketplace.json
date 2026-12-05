@@ -102,6 +102,12 @@
       "description": "265 development skills adapted from Mindrally, with individually reviewed technical guidance and progressive disclosure for Codex, GitHub Copilot and Claude Code.",
       "version": "0.1.1",
       "source": "./plugins/mindrally-skills"
+    },
+    {
+      "name": "2d-game-design",
+      "description": "Design and playtest original 2D games, then evaluate launch and monetization fit for CrazyGames, Poki, GameDistribution, itch.io, and Steam.",
+      "version": "0.1.0",
+      "source": "./plugins/2d-game-design"
     }
   ]
 }
