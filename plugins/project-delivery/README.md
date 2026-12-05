@@ -227,4 +227,4 @@ Specialist platform, provider, security, CI, deployment, and observability tools
 - [Research sources](https://github.com/sealad886/sealad886-codex-marketplace/blob/main/references/research-sources.md)
 - [Validation report](https://github.com/sealad886/sealad886-codex-marketplace/blob/main/references/validation-report.md)
 
-Project Delivery is maintained by Andrew Cox and licensed under the [MIT License](LICENSE). Copyright © 2026 Andrew Cox.
+Project Delivery is maintained by Andrew Cox and licensed under the [MIT License](LICENSE). Copyright © 2026 Andrew M. Cox.

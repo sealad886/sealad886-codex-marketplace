@@ -169,6 +169,33 @@ class MarketplaceTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("license_parity=true", result.stdout)
 
+    def test_historical_pinned_license_rejects_changes_to_mit_terms(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repository"
+            marketplace = create_repository_fixture(root)
+            entry = next(
+                item for item in marketplace["plugins"]
+                if item["name"] == "project-delivery"
+            )
+            license_path = root / entry["source"]["path"] / "LICENSE"
+            current = license_path.read_bytes()
+            altered = current.replace(b"Andrew M. Cox", b"Andrew Cox", 1).replace(
+                b"without restriction", b"with restrictions", 1
+            )
+            license_path.write_bytes(altered)
+            commit_fixture(root, "fixture: alter historical MIT terms")
+            entry["source"]["ref"] = run_git(root, "rev-parse", "HEAD").stdout.strip()
+            license_path.write_bytes(current)
+            write_marketplace(root, marketplace)
+
+            result = run_checker(root)
+
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn(
+                "byte-identical after normalizing the historical pinned holder",
+                result.stdout,
+            )
+
     def test_local_marketplace_entry_requires_complete_interface(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary) / "repository"

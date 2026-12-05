@@ -24,8 +24,8 @@ PROJECT_DELIVERY_PLUGIN_NAME = "project-delivery"
 PINNED_SOURCE_TYPE = "git-subdir"
 LOCAL_SOURCE_TYPE = "local"
 ALLOWED_SOURCE_TYPES = {PINNED_SOURCE_TYPE, LOCAL_SOURCE_TYPE}
-EXPECTED_LICENSE_SHA256 = "486b9c74f1d5bf1a5be12a8fe070db7cfad5a4901f083d4810a677b32f2d4993"
-EXPECTED_COPYRIGHT = "Copyright (c) 2026 Andrew Cox"
+EXPECTED_LICENSE_SHA256 = "d13c1f393919322ca1bf9075615fdec900908da423ee8f93f3ea41012b48d634"
+EXPECTED_COPYRIGHT = "Copyright (c) 2026 Andrew M. Cox"
 PLUGIN_NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SEMVER_PATTERN = (
     r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)"
@@ -405,16 +405,20 @@ def validate_entry(
         else:
             if root_bytes != package_bytes or (
                 pinned_license_bytes is not None
-                and root_bytes != pinned_license_bytes
+                and root_bytes != pinned_license_bytes.replace(
+                    b"Copyright (c) 2026 Andrew Cox",
+                    EXPECTED_COPYRIGHT.encode("utf-8"),
+                    1,
+                )
             ):
                 errors.append(
                     "root, working-tree, and pinned Project Delivery MIT license files "
-                    "must be byte-identical"
+                    "must be byte-identical after normalizing the historical pinned holder"
                 )
             actual_hash = hashlib.sha256(root_bytes).hexdigest()
             if actual_hash != EXPECTED_LICENSE_SHA256:
                 errors.append(
-                    "MIT license text differs from the approved Andrew Cox license: "
+                    "MIT license text differs from the approved Andrew M. Cox license: "
                     f"sha256={actual_hash}"
                 )
             license_lines = root_bytes.decode(

@@ -3,6 +3,15 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Marketplace 0.2.5 - 2026-12-05
+
+### Changed
+
+- Correct the marketplace's MIT copyright attribution and update the affected
+  plugin licenses and notices to use Andrew M. Cox.
+- Continue validating the full MIT text at the pinned Project Delivery revision
+  while accepting its historical spelling of the copyright holder's name.
+
 ## 2D Game Design 0.1.0 - 2026-12-05
 
 ### Added
