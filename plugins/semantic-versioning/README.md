@@ -78,4 +78,4 @@ Run repository plugin, distribution and marketplace validators and the semantic-
 
 The public contract includes skill responsibilities, helper CLI/JSON behavior, and documented template behavior. Follow SemVer for changes to that contract. Release identity is `semantic-versioning-v0.1.2`. Install with `codex plugin add semantic-versioning@sealad886-codex-marketplace` after adding this marketplace. Publishing from the example workflows requires project-specific configuration and authorization.
 
-Original code, prose and SVG artwork, copyright 2026 Andrew Cox, MIT licensed. Upstream references inform examples; no third-party implementation is bundled.
+Original code, prose and SVG artwork, copyright 2026 Andrew M. Cox, MIT licensed. Upstream references inform examples; no third-party implementation is bundled.

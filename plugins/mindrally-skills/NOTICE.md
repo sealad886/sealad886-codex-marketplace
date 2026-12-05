@@ -7,7 +7,7 @@ Upstream material is licensed under the Apache License, Version 2.0; the
 complete, unchanged upstream license is included in `LICENSE`. No upstream
 NOTICE file was present at this commit.
 
-Modified by Andrew Cox in 2026: adapted skill instructions for Codex and GitHub
+Modified by Andrew M. Cox in 2026: adapted skill instructions for Codex and GitHub
 Copilot, replaced unsupported and obsolete guidance after individual review,
 split workflow entry points from conditional technical references, and added
 portable manifests, packaging, validation and documentation. Each packaged
