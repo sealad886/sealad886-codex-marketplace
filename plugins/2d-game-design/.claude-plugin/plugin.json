@@ -1,0 +1,20 @@
+{
+  "name": "2d-game-design",
+  "version": "0.1.0",
+  "description": "Design and playtest original 2D games, then evaluate launch and monetization fit for CrazyGames, Poki, GameDistribution, itch.io, and Steam.",
+  "author": {
+    "name": "Andrew M. Cox",
+    "url": "https://github.com/sealad886"
+  },
+  "homepage": "https://github.com/sealad886/sealad886-codex-marketplace",
+  "repository": "https://github.com/sealad886/sealad886-codex-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "game-design",
+    "2d-games",
+    "playtesting",
+    "crazygames",
+    "html5",
+    "monetization"
+  ]
+}

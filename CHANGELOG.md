@@ -3,6 +3,16 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## 2D Game Design 0.1.0 - 2026-12-05
+
+### Added
+
+- Nine design tenets with playtests for original 2D games, covering controls,
+  onboarding, challenge, accessibility, performance, and monetization.
+- A CrazyGames Basic and Full Launch guide and a comparison with Poki,
+  GameDistribution, itch.io, and Steam.
+- One shared skill for Codex, GitHub Copilot, and Claude Code.
+
 ## Event-Driven Job Watcher 0.1.1 - 2026-11-19
 
 ### Changed

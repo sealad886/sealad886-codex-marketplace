@@ -1,0 +1,38 @@
+{
+  "name": "2d-game-design",
+  "version": "0.1.0",
+  "description": "Design and playtest original 2D games, then evaluate launch and monetization fit for CrazyGames, Poki, GameDistribution, itch.io, and Steam.",
+  "author": {
+    "name": "Andrew M. Cox",
+    "url": "https://github.com/sealad886"
+  },
+  "homepage": "https://github.com/sealad886/sealad886-codex-marketplace",
+  "repository": "https://github.com/sealad886/sealad886-codex-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "game-design",
+    "2d-games",
+    "playtesting",
+    "crazygames",
+    "html5",
+    "monetization"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "2D Game Design",
+    "shortDescription": "Design, test, and launch",
+    "longDescription": "Turn a 2D game idea or playable build into design decisions you can test. Review controls, onboarding, challenge, and performance, then evaluate CrazyGames launch readiness and compare ads, licensing, and direct sales across five platforms.",
+    "developerName": "Andrew M. Cox",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read"],
+    "defaultPrompt": [
+      "Turn my 2D game concept into a core loop, a playable slice, and a first-session playtest.",
+      "Audit this build for CrazyGames Basic Launch and tell me what evidence is missing.",
+      "Compare CrazyGames, Poki, GameDistribution, itch.io, and Steam for my game's build and revenue model."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "brandColor": "#5846B2",
+    "websiteURL": "https://github.com/sealad886/sealad886-codex-marketplace"
+  }
+}
