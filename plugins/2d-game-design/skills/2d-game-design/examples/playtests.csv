@@ -1,0 +1,10 @@
+scenario,build,variant,context,source,outcome,elapsed_ms
+First circuit closes,puzzle-17,glow,touch portrait,human,pass,8200
+First circuit closes,puzzle-17,glow,touch portrait,human,pass,9400
+First circuit closes,puzzle-17,glow,touch portrait,human,fail,
+First circuit closes,puzzle-17,plain,touch portrait,human,pass,16200
+First circuit closes,puzzle-17,plain,touch portrait,human,fail,
+First circuit closes,puzzle-17,plain,touch portrait,human,ineligible,
+Retry returns control,action-23,baseline,desktop keyboard,automated,pass,510
+Retry returns control,action-23,baseline,desktop keyboard,automated,pass,580
+Retry returns control,action-23,baseline,desktop keyboard,automated,fail,

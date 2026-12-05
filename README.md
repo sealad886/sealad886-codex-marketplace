@@ -130,9 +130,9 @@ Research decisions with cited evidence, comparable quantities, and explicit unce
 
 ### [2D Game Design](plugins/2d-game-design/README.md)
 
-Design and playtest original 2D games. Diagnose first-session friction, prepare for CrazyGames Basic or Full Launch, and compare monetization on Poki, GameDistribution, itch.io, and Steam.
+Design and playtest original 2D games. Compare playtest trials, inspect browser exports, and preview games in a resizable iframe. Prepare for CrazyGames Basic or Full Launch and compare monetization on Poki, GameDistribution, itch.io, and Steam.
 
-**Version:** `0.1.0` · [Design tenets and launch guides](plugins/2d-game-design/README.md)
+**Version:** `0.2.0` · [Design tenets, tools, and launch guides](plugins/2d-game-design/README.md)
 
 ### [Worktree Activity](plugins/worktree-activity/README.md)
 

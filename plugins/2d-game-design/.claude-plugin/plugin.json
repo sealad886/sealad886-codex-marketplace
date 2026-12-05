@@ -1,7 +1,7 @@
 {
   "name": "2d-game-design",
-  "version": "0.1.0",
-  "description": "Design and playtest original 2D games, then evaluate launch and monetization fit for CrazyGames, Poki, GameDistribution, itch.io, and Steam.",
+  "version": "0.2.0",
+  "description": "Design and playtest original 2D games with portable tools. Check browser builds and evaluate launch and monetization across game platforms.",
   "author": {
     "name": "Andrew M. Cox",
     "url": "https://github.com/sealad886"
