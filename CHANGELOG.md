@@ -3,6 +3,14 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Camofox Browser 0.1.5 - 2026-12-14
+
+### Added
+
+- Install the exact matching npm client automatically on the first MCP
+  connection after a marketplace install or update. Codex settings can load
+  before browser setup.
+
 ## Camofox Browser 0.1.4 - 2026-12-14
 
 ### Added
