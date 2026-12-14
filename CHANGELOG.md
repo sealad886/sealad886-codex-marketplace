@@ -3,6 +3,13 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Camofox Browser 0.1.7 - 2026-12-14
+
+### Changed
+
+- Install Camofox and its dependencies directly from npm, with no bundled
+  registry packages. Prepare the pinned browser runtime on first use.
+
 ## Camofox Browser 0.1.6 - 2026-12-14
 
 ### Changed
