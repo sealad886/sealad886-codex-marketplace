@@ -32,7 +32,7 @@ discoverable in Codex, GitHub Copilot, and Claude Code.
 
 Give agents a full headless browser with 46 MCP tools, managed server and browser setup, isolated sessions, screenshots, structured extraction, uploads, and downloads. Runs locally on macOS and Linux, or connects to an existing Camofox service.
 
-**Release:** `0.1.4` · [Setup and usage](plugins/camofox-mcp/README.md) · [Runtime source](https://github.com/sealad886/camofox-mcp)
+**Release:** `0.1.5` · [Setup and usage](plugins/camofox-mcp/README.md) · [Runtime source](https://github.com/sealad886/camofox-mcp)
 
 ### [Project Delivery](plugins/project-delivery/README.md)
 
@@ -275,7 +275,8 @@ Host features remain client-specific. Claude Code does not supply Codex panels,
 ChatGPT media presentation, or native Codex plugin settings. Conversation Visuals
 uses available local artifacts or connected tools; Local Translation uses its
 file/environment configuration path when the native settings modal is absent.
-Camofox requires explicit browser setup. Event-Driven Job Watcher's automatic
+Camofox installs its matching npm client on the first MCP connection. Browser
+setup is a separate step. Event-Driven Job Watcher's automatic
 chat resumption requires the Codex queue CLI.
 
 ### Retired plugins
