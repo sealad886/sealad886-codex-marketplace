@@ -3,6 +3,13 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Camofox Browser 0.1.6 - 2026-12-14
+
+### Changed
+
+- Pin the managed backend to AskJo Camofox Browser 1.19.0. Verified browser
+  startup, saved-session restoration from 1.18.1, and MCP downloads.
+
 ## Camofox Browser 0.1.5 - 2026-12-14
 
 ### Added
