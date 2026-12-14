@@ -3,6 +3,14 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Camofox Browser 0.1.4 - 2026-12-14
+
+### Added
+
+- Native Codex controls for the session group, request timeout, response and
+  artifact limits, and managed browser capacity. Saved preferences apply
+  after reconnecting MCP or restarting the managed browser.
+
 ## 2D Game Design 0.2.0 - 2026-12-05
 
 ### Added
