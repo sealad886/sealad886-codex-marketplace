@@ -54,6 +54,11 @@ Retries and queue rebuilds do not reset review rounds or reactivate clean source
 | --- | --- | --- | --- | --- | --- | --- |
 | Stable IDs | Exact attribution | Falsifiable claim | Source-confirmed matches | In-scope or preservation/direction | Every thread accounted for | Check/revision/outcome |
 
+For each repaired cause, link the affected entrypoints and decision owner to
+the reported failure, a second affected path (or evidence of isolation), and a
+valid control. Record before/after results, tested revision, and unverified
+paths. Reopen that entry if another round exposes the same cause.
+
 ## Final independent check and integration
 
 - Final head/base, reviewer context, report, explicit outcome, remaining findings:
