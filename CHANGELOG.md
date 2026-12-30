@@ -3,6 +3,15 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Iterating PR Bot Fixes 0.2.4 - 2026-12-30
+
+### Changed
+
+- Trace each reported failure to the first incorrect decision and search for
+  other callers, including unchanged files and paths that bypass the rule.
+- Record the original failure, a valid control, and a second affected path when
+  available. Reopen the investigation if a later round reveals the same cause.
+
 ## Marketplace plugin updates - 2026-12-30
 
 ### Changed

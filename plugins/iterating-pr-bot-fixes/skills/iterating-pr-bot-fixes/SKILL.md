@@ -79,14 +79,19 @@ additional artifact.
    pushing. An early coherent repair needed to unblock CI/review must record its
    reason and refresh affected revision evidence; it does not waive any source.
 5. **Investigate actionable findings before editing.** Use the
-   [pattern and scope procedure](references/pattern-analysis.md). Confirm root
-   cause and search local, regional, and global equivalents. Fix coherent
-   in-scope clusters, verify behavior at the owning boundary, and disposition
-   every comment/thread, including duplicates. For unrelated defects, create a
-   narrow linked follow-up only under the lifecycle's issue authority; in a
-   read-only mode report the proposed follow-up instead. A follow-up cannot
-   justify an unsafe symptom patch. Resolve threads only after the actual ask
-   is addressed; retain no-change rationales and independent-report findings.
+   [pattern and scope procedure](references/pattern-analysis.md). For each cause,
+   trace the failing input through the reported path to the first incorrect
+   decision. Search the whole repository for other paths that make, reuse,
+   or bypass that decision, including unchanged files. Fix the rule at its
+   owner and cover all affected in-scope callers. Before marking a fix complete,
+   record results for the original failure, a nearby valid control, and a
+   distinct affected path when one exists. If isolated, cite the search
+   evidence. Account for every comment and thread, including duplicates.
+   For unrelated defects, create a narrow linked follow-up only under the
+   lifecycle's issue authority. In read-only mode, report the proposed follow-up
+   instead. A follow-up cannot justify an unsafe symptom patch. Resolve threads
+   only after the actual ask is addressed; retain no-change rationales and
+   independent-report findings.
    For failing CI, bind the actual tested revision and first meaningful error
    before choosing a product fix, environment action, or bounded rerun. Neither
    failure classification nor a passing retry waives a required gate. Batch all
