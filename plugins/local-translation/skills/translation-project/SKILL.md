@@ -5,7 +5,7 @@ description: Coordinate a translation project by assigning the plugin's separate
 
 # Translation Project Coordinator
 
-Run the project as its coordinator. Assign the separate role skills in the
+The lead owns dispatch and acceptance tracking. A delegated worker with no dispatch rights returns the staffing plan to the lead. Assign the separate role skills in the
 [skill directory](../.shared/references/roles.md); do not simulate a team by
 changing personas within one answer. Read the
 [expert contract](../.shared/references/expert-contract.md) and

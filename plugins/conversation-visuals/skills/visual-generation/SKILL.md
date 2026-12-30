@@ -18,6 +18,8 @@ preference permits it; suggest first for images, slides, and video.
 
 ## Inputs and evidence
 
+A coordination-only lead assigns the visual brief and sharing limits. The executor returns the asset, provenance, and any display gap for the lead to report.
+
 Resolve the concept, factual constraints, intended medium, aspect ratio,
 accessibility needs, output location, host tool support, authorization for
 writes, provider cost, and latency. Distinguish visual facts that require

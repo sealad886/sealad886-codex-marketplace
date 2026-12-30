@@ -2,7 +2,7 @@
 
 # Repository Guidance
 
-Version: **0.1.1**. Create, adapt, and audit coding-agent instructions using the
+Version: **0.1.2**. Create, adapt, and audit coding-agent instructions using the
 repository’s actual architecture, commands, tests, and delivery policies.
 
 The [repository-guidance skill](skills/repository-guidance/SKILL.md) turns useful

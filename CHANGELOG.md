@@ -3,6 +3,40 @@
 This file records user-visible marketplace and contained plugin changes. Dates
 use ISO 8601 and plugin versions follow Semantic Versioning.
 
+## Marketplace plugin updates - 2026-12-30
+
+### Changed
+
+- Clarify when agents should use each skill, what evidence to collect, and how
+  to handle incomplete work across all 17 remaining packages.
+- Refresh the pinned Codex sources for Project Delivery, Conversation Visuals,
+  and MLX Optimizer.
+
+### Removed
+
+- Remove Camofox Browser from the catalogs and delete the retired custom
+  iCloud Mail package from the checkout.
+
+### Package versions
+
+- project-delivery 1.5.2
+- conversation-visuals 0.1.4
+- mlx-optimizer 0.2.7
+- semantic-versioning 0.1.3
+- event-driven-job-watcher 0.1.2
+- build-multi-target-tauri-apps 0.2.2
+- iterating-pr-bot-fixes 0.2.3
+- repo-consolidation 0.3.2
+- conventional-commit 0.2.2
+- simplify-code 0.2.2
+- adversarial-audit 0.2.2
+- web-research 0.2.2
+- repository-guidance 0.1.2
+- local-translation 0.6.2
+- mindrally-skills 0.1.2
+- worktree-activity 0.2.1
+- 2d-game-design 0.2.1
+
 ## Camofox Browser 0.1.7 - 2026-12-14
 
 ### Changed

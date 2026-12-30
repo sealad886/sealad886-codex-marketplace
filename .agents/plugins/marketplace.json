@@ -167,18 +167,6 @@
       "category": "Developer Tools"
     },
     {
-      "name": "camofox-mcp",
-      "source": {
-        "source": "local",
-        "path": "./plugins/camofox-mcp"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    },
-    {
       "name": "local-translation",
       "source": {
         "source": "local",

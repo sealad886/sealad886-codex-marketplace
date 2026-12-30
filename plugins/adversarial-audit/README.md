@@ -2,7 +2,7 @@
 
 # Adversarial Audit
 
-Version: **0.2.1**. One self-contained skill for finding consequential correctness,
+Version: **0.2.2**. One self-contained skill for finding consequential correctness,
 performance, resource, testing, contract, and operational defects with evidence.
 
 [The adversarial-audit skill](skills/adversarial-audit/SKILL.md) distinguishes an

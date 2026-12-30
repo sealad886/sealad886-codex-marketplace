@@ -11,8 +11,9 @@ Use for developing Python Odoo addons, ORM methods, XML/QWeb views, controllers,
 
 ## Inputs and evidence
 
-Inspect Odoo version/edition, addon manifest/load order, recordset model semantics, base views and ACL/record-rule requirements. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect Odoo version/edition, addon manifest/load order, recordset model semantics, base views and ACL/record-rule requirements. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

@@ -1,6 +1,6 @@
 # Event-Driven Job Watcher
 
-Version **0.1.1**. Wait for builds, tests, and batch jobs without polling. The
+Version **0.1.2**. Wait for builds, tests, and batch jobs without polling. The
 [shared skill](skills/event-driven-job-watcher/SKILL.md) records a local receipt
 or uses a service's durable completion event. In Codex, the local helper can
 also queue one wakeup for the originating chat.

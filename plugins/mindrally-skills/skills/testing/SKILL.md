@@ -8,13 +8,13 @@ description: "Use when selecting or improving tests that prove a requirement, fa
 ## When to invoke
 
 Use when selecting or improving tests that prove a requirement, failure mode, public contract, or regression.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect the requirement/defect, public interfaces, risk, existing test framework/fixtures, environment, and validation cost.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 

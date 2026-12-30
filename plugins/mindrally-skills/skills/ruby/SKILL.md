@@ -8,13 +8,13 @@ description: "Use when implementing Ruby objects, modules, collections, errors, 
 ## When to invoke
 
 Use when implementing Ruby objects, modules, collections, errors, or version-specific language behavior.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect Ruby version, Gemfile/lockfile, public interfaces, object lifetime, and the project’s test/lint conventions.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 

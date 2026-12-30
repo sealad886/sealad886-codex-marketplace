@@ -7,9 +7,11 @@ description: "Use when implementing ASP.NET Core APIs, middleware, authenticatio
 
 ## When to invoke
 
-Use when implementing ASP.NET Core APIs, middleware, authentication, authorization, caching, or configuration. Preserve the repository's established stack and conventions.
+Use when implementing ASP.NET Core APIs, middleware, authentication, authorization, caching, or configuration.
 
 ## Inputs and evidence
+
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
 
 Inspect target .NET framework, Program pipeline, endpoint/controller structure, options, authentication scheme, and deployment topology. Identify installed versions, affected callers,
 existing tests, and the user's requested behavior before editing.
@@ -25,19 +27,16 @@ feature, API, or verification concern; follow its primary links for version deta
 
 ## Outputs and handoff
 
-Report the changed behavior, affected files, checks and their actual outcomes,
-and remaining limitations. Include relevant configuration or migration steps.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 
-Verify the requested behavior at its public boundary, including a meaningful
-failure case. Separate static review from executed tests and runtime acceptance.
+Check the public boundary and a failure case. Distinguish review, tests, and runtime acceptance.
 
 ## Must not
 
-Do not change the stack, dependencies, or architecture merely to match examples.
-Do not expose credentials or private data. External writes, deployments, paid
-operations, and destructive changes require authority from the user's request.
+Preserve the stack, dependencies, and architecture unless required. Protect secrets and private data. Require user authority
+for external writes, deployments, costs, or destructive changes.
 
 ---
 

@@ -4,7 +4,7 @@
 
 One skills-only plugin containing all **265** skills from
 [Mindrally/skills](https://github.com/Mindrally/skills), adapted for **Codex,
-GitHub Copilot and Claude Code**. Version **0.1.1**.
+GitHub Copilot and Claude Code**. Version **0.1.2**.
 
 **Mindrally's skills collection** is the original source and inspiration, pinned
 to [commit `7682ca77710e0971eab4e0ae5dddfa281aea0ba5`](https://github.com/Mindrally/skills/tree/7682ca77710e0971eab4e0ae5dddfa281aea0ba5).

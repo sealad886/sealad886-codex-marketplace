@@ -17,6 +17,8 @@ more polished.
 
 ## Inputs and evidence
 
+A coordination-only lead assigns the visual brief and sharing limits. The executor returns the asset, provenance, and any display gap for the lead to report.
+
 Resolve the audience, purpose, frame count, duration, presentation format,
 brand/accessibility constraints, factual sources, host rendering/export
 capabilities, and authorization for file writes or costly generation. Preserve

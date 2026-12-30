@@ -2,7 +2,7 @@
 
 # Conventional Commit
 
-Version **0.2.1**. One standalone skill for inspecting dirty Git work, selecting
+Version **0.2.2**. One standalone skill for inspecting dirty Git work, selecting
 coherent changes, and creating verified local Conventional Commits while
 preserving excluded bytes and staging.
 

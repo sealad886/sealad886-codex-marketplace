@@ -1,6 +1,6 @@
 {
   "name": "semantic-versioning",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Agent-owned release assessment, native version management, and verified CI release recipes.",
   "author": {
     "name": "Andrew Cox",

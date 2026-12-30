@@ -24,6 +24,8 @@ Honor report-only, no-network, no-install, no-commit, and other task constraints
 
 ## Inputs and evidence
 
+Under coordination-only rules, assign the audit to an independent reviewer. That reviewer tests the scoped claims directly and returns reproduction evidence and coverage gaps.
+
 Establish the following from the request and current system before acting:
 
 - Target repository/system, revision or artifact identity, relevant instructions,

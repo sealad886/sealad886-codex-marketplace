@@ -1,6 +1,6 @@
 # Release assessment rules
 
-Read when assessing impact. This file is the shared policy; load once per task.
+Read once per task. Coordination-only leads assign assessment and verification to executors. Reuse authorization for the named release unit and channel. A commit or merge alone grants no publication rights.
 
 ## Contract and evidence
 

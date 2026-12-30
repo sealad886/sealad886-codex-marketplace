@@ -30,10 +30,6 @@ an independent review.
 
 Project Delivery, Conversation Visuals, and MLX Optimizer each own their contribution contracts. Use the [Project Delivery guide](plugins/project-delivery/README.md) for lifecycle and routing changes, the [Conversation Visuals guide](plugins/conversation-visuals/README.md) and its [security policy](plugins/conversation-visuals/SECURITY.md) for visual-selection, MCP, provenance, privacy, and consent changes, and the [MLX Optimizer guide](plugins/mlx-optimizer/README.md) for MLX skills, references, scripts, and measurement contracts.
 
-The custom iCloud Mail package is retired from the active catalogs. Its
-[package guide](plugins/icloud-mail/README.md) and [security policy](plugins/icloud-mail/SECURITY.md)
-document the retained implementation.
-
 Semantic Versioning follows the same release and validation requirements. Its [package guide](plugins/semantic-versioning/README.md) describes native examples, helper contracts, progressive disclosure, and release boundaries. Its catalog entry uses the package in this marketplace checkout so Codex can show its details before installation. Immutable Git tags still identify published releases; validate the package before publishing a new version.
 
 Build Multi-target Tauri Apps follows the same package and release contracts. Its [guide](plugins/build-multi-target-tauri-apps/README.md) and [research ledger](plugins/build-multi-target-tauri-apps/skills/.shared/research.md) define original capability adaptation, target evidence and source freshness. Keep shared references inside its skill tree so the distribution remains self-contained.
@@ -50,20 +46,6 @@ runtime assets under its skill tree, and use the [tool guide](plugins/2d-game-de
 to document extension points. Run `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python
 -m unittest discover -s tests -p 'test_2d_game_design.py' -v` when changing
 these tools.
-
-## Camofox Browser source ownership
-
-[Camofox Browser](plugins/camofox-mcp/README.md) is maintained in
-[`sealad886/camofox-mcp`](https://github.com/sealad886/camofox-mcp). Make runtime,
-setup, skill, asset and version changes there first. After its matching npm
-version is published, copy that release's entire `plugin/` directory to
-`plugins/camofox-mcp/`, including hidden files. Verify byte parity, package
-validation and a clean consumer installation before publishing this marketplace.
-The local catalog source keeps the full plugin details visible before install.
-Do not create a second server implementation or follow npm latest implicitly.
-Claude metadata and installation guidance follow the same upstream-first
-release process. Never reuse an existing Camofox plugin version for a changed
-package or bump its plugin version ahead of the matching npm release.
 
 Local Translation owns its [package guide](plugins/local-translation/README.md)
 and [security policy](plugins/local-translation/SECURITY.md). Its stdlib MCP runtime
@@ -272,7 +254,6 @@ python3 scripts/check_route_receipts.py \
   tests/fixtures/blind-route-observations-v1.3.1.json \
   --root . --allow-subset --allow-historical-annotations
 python3 plugins/conversation-visuals/mcp/server.py --self-test
-python3 plugins/icloud-mail/mcp/server.py --self-test
 python3 scripts/check_marketplace.py .
 python3 scripts/check_copilot_marketplace.py .
 python3 scripts/check_claude_marketplace.py .

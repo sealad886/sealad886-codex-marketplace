@@ -12,6 +12,8 @@ Use this skill for repo-wide MLX performance reviews and unknown bottlenecks.
 
 ## Inputs and evidence
 
+Assign runtime checks to an executor with authorized Apple Silicon host access. If the sandbox blocks MLX, report the skipped measurement and continue static review.
+
 Before any Python execution, use the target repo's `.venv`. Never install
 Python packages globally. Resolve repository state, dependency files, entry
 points, benchmark commands, correctness signals, and these references:

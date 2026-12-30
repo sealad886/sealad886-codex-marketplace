@@ -56,7 +56,6 @@ EXPECTED_SKILL_COUNTS = {
     "worktree-activity": 1,
     "mindrally-skills": 265,
     "local-translation": 20,
-    "camofox-mcp": 1,
     "iterating-pr-bot-fixes": 1,
     "repo-consolidation": 1,
     "conventional-commit": 1,
@@ -72,8 +71,6 @@ EXPECTED_SKILL_COUNTS = {
 }
 PLUGIN_RESOURCE_DIRECTORIES = {
     "local-translation": ("mcp", "examples", "assets"),
-    "camofox-mcp": ("scripts", "assets"),
-    "icloud-mail": ("mcp",),
     "semantic-versioning": ("references", "scripts", "templates", "examples"),
     "mlx-optimizer": (
         ".cursor-plugin",

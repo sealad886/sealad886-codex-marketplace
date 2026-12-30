@@ -8,13 +8,13 @@ description: "Use when reviewing or implementing input handling, authorization, 
 ## When to invoke
 
 Use when reviewing or implementing input handling, authorization, secrets, sessions, injection defenses, or backend security controls.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect trust boundaries, threat model, auth/session design, data sensitivity, database APIs, logs, and existing security policy.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 

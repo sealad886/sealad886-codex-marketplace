@@ -68,7 +68,7 @@ For a machine-comparable or cross-agent route receipt, use the canonical install
 
 ## Bounded delegation
 
-For large or independently reviewable work, delegation is optional and evidence-driven, never a mandatory swarm. Give each subagent one bounded outcome, exact inputs and repository revision, authority limits, expected artifact, and completion evidence. Use dependency waves and single-writer ownership for overlapping files. A fresh-context agent is preferred for independent review or security assessment when proportionate. Delegation never expands user authority; the primary agent remains accountable for reconciling conflicts, validating evidence, applying gates, and producing the final handoff.
+Follow the host’s role rules. A coordination-only lead assigns investigation, edits, checks, and delivery. If delegation is unavailable, disclose the gap and ask before taking over. Where delegation is optional, use it for independent work when useful. Give each subagent one bounded outcome, exact inputs and repository revision, authority limits, expected artifact, and completion evidence. Use dependency waves and single-writer ownership for overlapping files. A fresh-context agent is preferred for independent review or security assessment when proportionate. Delegation never expands user authority; the primary agent remains accountable for reconciling conflicts, validating evidence, applying gates, and producing the final handoff.
 
 ## Outputs and handoff
 

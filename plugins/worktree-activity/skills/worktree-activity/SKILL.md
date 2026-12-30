@@ -5,7 +5,7 @@ description: Register and reconcile unfinished development owned by a user-facin
 
 # Worktree Activity
 
-Keep unfinished development attributable to its responsible user-facing conversation until that conversation verifies completion or reconciles user-authorized cancellation.
+Keep ownership with the original coordinator. If local rules prevent that coordinator from writing the registry, report the blocked mutation and preserve the record. Never transfer the coordinator’s identity to a worker.
 
 Read [runtime identity](references/runtime-identity.md) before relying on native identity. Read the [lifecycle and CLI contract](references/lifecycle.md) for mutations and failure handling. The packaged executable is [scripts/worktree_activity.py](scripts/worktree_activity.py); resolve it relative to this skill's installed directory, never the target checkout or an assumed cache path. Follow the [package setup](../../README.md) before running it.
 

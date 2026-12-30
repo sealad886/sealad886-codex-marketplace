@@ -23,6 +23,8 @@ in task authority. Otherwise deliver in the conversation.
 
 ## Inputs and evidence
 
+A coordination-only lead assigns a specific claim and source scope. The researcher returns direct links, dates, and unresolved contradictions for the lead to assess.
+
 - Question, decision, audience, required depth, time budget, and evidence threshold.
 - Supplied links/documents, relevant date range, location/jurisdiction, applicable
   software/product version, and any existing evidence or conflicting claims.

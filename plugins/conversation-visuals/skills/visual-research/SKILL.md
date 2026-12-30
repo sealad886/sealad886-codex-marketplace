@@ -16,6 +16,8 @@ media, or when the user explicitly requests an online or sourced image.
 
 ## Inputs and evidence
 
+A coordination-only lead assigns the visual brief and sharing limits. The executor returns the asset, provenance, and any display gap for the lead to report.
+
 Resolve the subject, intended explanatory role, currentness, region, number of
 items, acceptable sources, and whether embedding or linking is appropriate.
 Use current primary or authoritative sources for time-sensitive or evidentiary

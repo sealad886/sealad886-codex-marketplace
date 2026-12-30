@@ -16,6 +16,8 @@ new worktrees, or unrelated implementation.
 
 ## Inputs and evidence
 
+A coordination-only lead assigns one writer to the existing checkout. Return commit IDs and remaining staged changes. Stop at the local commit for a commit-only request.
+
 Resolve repository root/common Git directory, current branch and upstream,
 applicable instructions, requested scope, and execution/plan mode. Inspect
 staged, unstaged, untracked, deleted, renamed, binary, and generated content.

@@ -8,13 +8,13 @@ description: "Use when implementing Svelte components, runes, snippets, state sh
 ## When to invoke
 
 Use when implementing Svelte components, runes, snippets, state sharing, effects, or a deliberate legacy-to-runes migration.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect Svelte/compiler major, component mode, props/events, shared state ownership, SSR context, and existing component tests.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 
