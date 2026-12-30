@@ -11,8 +11,9 @@ Use for integrating OpenAI text, tools, structured output, embeddings, multimoda
 
 ## Inputs and evidence
 
-Inspect installed SDK/version, configured API endpoint, model access/capabilities, data policy, token/cost limits and current official documentation. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect installed SDK/version, configured API endpoint, model access/capabilities, data policy, token/cost limits and current official documentation. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

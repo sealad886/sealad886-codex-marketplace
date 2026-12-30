@@ -11,8 +11,9 @@ Use for configuring PostCSS transforms, browser targets, nesting, prefixing, min
 
 ## Inputs and evidence
 
-Inspect PostCSS/plugin versions, ESM/CommonJS config loading, framework defaults, Browserslist targets and generated CSS contract. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect PostCSS/plugin versions, ESM/CommonJS config loading, framework defaults, Browserslist targets and generated CSS contract. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

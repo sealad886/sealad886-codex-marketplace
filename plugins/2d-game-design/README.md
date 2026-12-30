@@ -1,6 +1,6 @@
 # 2D Game Design
 
-Version **0.2.0**. Design a playable slice, compare playtest outcomes, audit a browser export, or choose where to monetize an original 2D game. The skill and playtest tools work across genres and engines. The browser tools operate on HTML exports and locally served builds.
+Version **0.2.1**. Design a playable slice, compare playtest outcomes, audit a browser export, or choose where to monetize an original 2D game. The skill and playtest tools work across genres and engines. The browser tools operate on HTML exports and locally served builds.
 
 - [Design tenets](skills/2d-game-design/references/design-tenets.md) pair each principle with an observable failure, a test, and the evidence behind it.
 - [CrazyGames launch](skills/2d-game-design/references/crazygames.md) covers Basic and Full Launch, submission QA, metric interpretation, and ad lifecycle tests.

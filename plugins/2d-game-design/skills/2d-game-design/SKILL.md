@@ -11,6 +11,8 @@ Use for a design decision, a playable build review, interpretation of player dat
 
 ## Inputs and evidence
 
+A coordination-only lead assigns the build and playtest question. The executor reports the observed play session separately from design hypotheses.
+
 Identify the player and intended experience, genre, core action, input and device targets, engine or build, and release stage. Inspect supplied artifacts and the actual run instructions, build, input mappings, opening level, retry path, and player data as relevant. Proceed with stated assumptions where details are missing.
 
 Work through the game's existing inputs, scene or level format, run commands, and test tools. Define scenarios in player terms and use engine-specific implementation where the project requires it. A scenario can describe a puzzle action, a timing window, a menu interaction, save recovery, or any other observable behavior.

@@ -8,13 +8,13 @@ description: "Use when implementing or reviewing Solidity state transitions, per
 ## When to invoke
 
 Use when implementing or reviewing Solidity state transitions, permissions, token interactions, gas behavior, or wallet transaction integration.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect compiler/EVM target, dependencies, storage layout, value flow, admin/upgrade authority, invariants, and test network.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 

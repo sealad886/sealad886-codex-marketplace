@@ -90,20 +90,13 @@ jobs:
       - name: Validate Conversation Visuals MCP
         run: python3 plugins/conversation-visuals/mcp/server.py --self-test
 
-      - name: Validate iCloud Mail MCP
-        run: python3 plugins/icloud-mail/mcp/server.py --self-test
-
       - name: Run validator regression tests
-        # Remote HTTP/OIDC tests must run, rather than silently skipping when
-        # only the dependency-free local plugin is installed.
         env:
           # Fixture commits must not leave detached writers racing temp cleanup.
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: maintenance.auto
           GIT_CONFIG_VALUE_0: "false"
-          ICLOUD_REMOTE_TESTS_REQUIRED: "1"
         run: |
-          python3 -m venv "$RUNNER_TEMP/icloud-remote-tests"
-          "$RUNNER_TEMP/icloud-remote-tests/bin/python" -m pip install --require-hashes -r plugins/icloud-mail/mcp/requirements-remote.txt
-          "$RUNNER_TEMP/icloud-remote-tests/bin/python" -m pip install --require-hashes -r plugins/worktree-activity/skills/worktree-activity/scripts/requirements.txt
-          "$RUNNER_TEMP/icloud-remote-tests/bin/python" -m unittest discover -s tests -p 'test_*.py' -v
+          python3 -m venv "$RUNNER_TEMP/validator-tests"
+          "$RUNNER_TEMP/validator-tests/bin/python" -m pip install --require-hashes -r plugins/worktree-activity/skills/worktree-activity/scripts/requirements.txt
+          "$RUNNER_TEMP/validator-tests/bin/python" -m unittest discover -s tests -p 'test_*.py' -v

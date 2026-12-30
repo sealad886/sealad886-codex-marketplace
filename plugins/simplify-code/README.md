@@ -2,7 +2,7 @@
 
 # Simplify Code
 
-Version: **0.2.1**. One skill for removing unnecessary layers and obsolete source,
+Version: **0.2.2**. One skill for removing unnecessary layers and obsolete source,
 centralizing shared rules, and making required behavior easier to understand.
 
 [The simplify-code skill](skills/simplify-code/SKILL.md) traces ownership through

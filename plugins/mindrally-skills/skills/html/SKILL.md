@@ -11,8 +11,9 @@ Use for HTML semantics and browser markup contracts.
 
 ## Inputs and evidence
 
-Inspect existing document structure, browser support, form submission behavior, accessible names, and framework output. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect existing document structure, browser support, form submission behavior, accessible names, and framework output. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

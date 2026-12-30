@@ -13,6 +13,8 @@ streaming output, or latency/throughput questions.
 
 ## Inputs and evidence
 
+Assign runtime checks to an executor with authorized Apple Silicon host access. If the sandbox blocks MLX, report the skipped measurement and continue static review.
+
 Before any Python execution, use the target repo's `.venv`. Never install
 Python packages globally. Identify the inference entry point, representative
 inputs, correctness rule, benchmark command, and MLX version. Read:

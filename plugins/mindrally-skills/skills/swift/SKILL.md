@@ -8,19 +8,19 @@ description: "Use when changing Swift models, concurrency, errors, persistence, 
 ## When to invoke
 
 Use when changing Swift models, concurrency, errors, persistence, platform integration, or SwiftUI-facing application behavior.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect Swift/Xcode versions, package/deployment targets, platform APIs, actor isolation, state ownership, and available devices.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
 1. Define the behavior and deployment-compatible API boundary.
 2. Implement clear ownership, error handling, and isolation using the project’s architecture.
-3. Build supported targets and run focused tests, then profile only when performance is part of the change.
+3. Keep Debug builds outside `/Applications` and test appearance per app. Build supported targets and run focused tests, then profile only when performance is part of the change.
 
 Read [implementation decisions](references/patterns.md) only for the relevant
 API, configuration, or failure-handling detail. Consult primary documentation
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 

@@ -11,8 +11,9 @@ Use for building PySpark transformations, joins/windows, idempotent ETL, or Apac
 
 ## Inputs and evidence
 
-Inspect Spark/PySpark/Iceberg/catalog versions, source/sink schemas, key/time semantics, partitioning, SparkSession ownership and data-quality invariants. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect Spark/PySpark/Iceberg/catalog versions, source/sink schemas, key/time semantics, partitioning, SparkSession ownership and data-quality invariants. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

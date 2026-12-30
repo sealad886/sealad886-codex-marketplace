@@ -2,7 +2,7 @@
 
 # Web Research
 
-Version: **0.2.1**. One skill for researching a question, comparing decisions,
+Version: **0.2.2**. One skill for researching a question, comparing decisions,
 refreshing existing briefs, and checking quantitative evidence with citations and
 honest uncertainty.
 

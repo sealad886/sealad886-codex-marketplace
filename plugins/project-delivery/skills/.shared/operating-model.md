@@ -2,7 +2,7 @@
 
 ## Principles
 
-1. Inspect before inventing. Read applicable instructions, canonical docs, source, tests, history, CI/release configuration, and relevant prior artifacts.
+1. Executors work directly within their assignment. Check the existing branch, status, and diff before edits. Preserve unrelated staging and reuse approvals within scope. Read applicable instructions, canonical docs, source, tests, history, CI/release configuration, and relevant prior artifacts.
 2. Reuse before create. Extend canonical modules and documents; do not introduce shadow implementations or parallel process folders.
 3. Prefer the simplest sufficient solution. Choose the least complex approach that fully satisfies the user's outcome and explicit constraints while protecting correctness, safety, compatibility, and evidence quality.
 4. Separate epistemic states. Label repository/tool facts, user requirements, assumptions, agent decisions, open questions, and residual risks.

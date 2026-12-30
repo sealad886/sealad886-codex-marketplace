@@ -24,6 +24,8 @@ creating worktrees, publication, or deployment. Follow controlling task policies
 
 ## Inputs and evidence
 
+A coordination-only lead assigns one owner for the affected callers. The executor checks branch, status, and diff first, then returns the smallest verified change and any untested paths.
+
 - Requested files/module/feature and the intended behavior that must survive.
   If no target is named, use the current task's changed code and immediate callers;
   if neither exists, resolve the target before editing.

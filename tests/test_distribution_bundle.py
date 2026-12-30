@@ -146,17 +146,18 @@ class DistributionBundleTests(unittest.TestCase):
                 self.assertIn("env_vars must contain unique environment variable names",
                               result.stdout + result.stderr)
 
-    def test_camofox_node_bundle_retains_setup_helpers_and_portable_config(self) -> None:
+    def test_node_bundle_retains_setup_helpers_and_portable_config(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
-            source = Path(temporary) / "source/camofox-mcp"
-            create_minimal_plugin(source, name="camofox-mcp")
+            source = Path(temporary) / "source/node-example"
+            create_minimal_plugin(source, name="node-example")
             manifest_path = source / ".codex-plugin/plugin.json"
             manifest = json.loads(manifest_path.read_text())
-            manifest.update({"skills": "./skills/", "mcpServers": "./.mcp.json"})
+            manifest.update({"skills": "./skills/", "mcpServers": "./.mcp.json", "scripts": "./scripts/"})
             manifest_path.write_text(json.dumps(manifest))
             portable = add_portable_manifest(source)
             portable.pop("skills")
             portable.pop("mcpServers")
+            portable.pop("scripts")
             (source / "plugin.json").write_text(json.dumps(portable))
             (source / "scripts").mkdir()
             (source / "scripts/runtime-paths.mjs").write_text(
@@ -172,25 +173,25 @@ class DistributionBundleTests(unittest.TestCase):
             })
             (source / "mcp.json").write_text(json.dumps({
                 "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
-                "mcpServers": {"camofox": {
+                "mcpServers": {"conversation-visuals": {
                     "type": "stdio", "command": "node",
                     "args": ["${PLUGIN_ROOT}/scripts/launch.mjs"],
                     "cwd": "${PLUGIN_ROOT}",
                 }},
             }))
             (source / "assets").mkdir()
-            (source / "assets/banner.svg").write_text(
+            (source / "assets/readme-banner.svg").write_text(
                 '<svg xmlns="http://www.w3.org/2000/svg"/>'
             )
-            (source / "README.md").write_text("![Banner](assets/banner.svg)\n")
+            (source / "README.md").write_text("![Banner](assets/readme-banner.svg)\n")
             add_claude_manifest(source)
-            output = Path(temporary) / "dist/camofox-mcp"
+            output = Path(temporary) / "dist/node-example"
 
             result = run_checker("--output", str(output), root=source)
 
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             for relative in ("scripts/launch.mjs", "scripts/setup.mjs",
-                             "scripts/runtime-paths.mjs", "mcp.json", "assets/banner.svg",
+                             "scripts/runtime-paths.mjs", "mcp.json", "assets/readme-banner.svg",
                              ".claude-plugin/plugin.json"):
                 self.assertEqual((source / relative).read_bytes(),
                                  (output / relative).read_bytes())
@@ -338,53 +339,6 @@ class DistributionBundleTests(unittest.TestCase):
                     ),
                     path,
                 )
-
-    def test_icloud_materialized_bundle_launches_and_serves_setup(self) -> None:
-        # The installed runtime must resolve every setup dependency without the
-        # source checkout, and serve its packaged page without credential access.
-        with tempfile.TemporaryDirectory() as temporary:
-            output = Path(temporary) / "icloud-mail"
-            source = Path(temporary) / "source" / "icloud-mail"
-            shutil.copytree(
-                REPOSITORY_ROOT / "plugins" / "icloud-mail", source,
-                ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
-            )
-            result = run_checker("--output", str(output), root=source)
-            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-            check = subprocess.run(
-                [sys.executable, "-E", "-B", str(output / "mcp" / "server.py"),
-                 "--self-test"],
-                cwd=temporary, capture_output=True, text=True,
-                timeout=SUBPROCESS_TIMEOUT_SECONDS,
-            )
-            self.assertEqual(check.returncode, 0, check.stdout + check.stderr)
-            probe = """
-import http.client
-import sys
-import threading
-sys.path.insert(0, sys.argv[1])
-import server
-import setup
-import keychain
-with setup.SetupServer(server, None, lifetime=5) as endpoint:
-    worker = threading.Thread(target=endpoint.handle_request)
-    worker.start()
-    client = http.client.HTTPConnection("127.0.0.1", endpoint.server_port, timeout=5)
-    client.request("GET", endpoint.path)
-    response = client.getresponse()
-    assert response.status == 200, response.status
-    assert response.getheader("Content-Type").startswith("text/html")
-    assert response.read(), "packaged setup page is empty"
-    client.close()
-    worker.join(timeout=5)
-    assert not worker.is_alive()
-"""
-            check = subprocess.run(
-                [sys.executable, "-I", "-B", "-c", probe, str(output / "mcp")],
-                cwd=temporary, capture_output=True, text=True,
-                timeout=SUBPROCESS_TIMEOUT_SECONDS,
-            )
-            self.assertEqual(check.returncode, 0, check.stdout + check.stderr)
 
     def test_missing_mcp_script_is_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

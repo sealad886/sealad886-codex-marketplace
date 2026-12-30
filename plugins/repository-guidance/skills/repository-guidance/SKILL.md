@@ -16,6 +16,8 @@ Use external examples as questions to investigate, never as authority over the t
 
 ## Inputs and evidence
 
+Check the target’s role rules before drafting. Distinguish lead decisions, direct executor duties, and any fallback when delegation is unavailable.
+
 Resolve the target checkout and requested output: audit/report, draft, or file edits.
 Read applicable root and nested instructions, contribution and release guides,
 package/build manifests, CI, representative code, and existing tests. Inspect Git

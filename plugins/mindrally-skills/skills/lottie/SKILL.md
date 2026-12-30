@@ -11,8 +11,9 @@ Use for integrating Lottie or dotLottie web animation, playback events, loading,
 
 ## Inputs and evidence
 
-Inspect player/package versions, asset licenses, actual renderer, animation features, SSR boundaries, and target-device budgets. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect player/package versions, asset licenses, actual renderer, animation features, SSR boundaries, and target-device budgets. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

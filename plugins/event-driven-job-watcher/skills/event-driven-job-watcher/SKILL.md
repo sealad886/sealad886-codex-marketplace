@@ -13,6 +13,8 @@ receipt, tell the user where the result will land, and yield.
 
 ## Inputs and evidence
 
+Keep the callback with the owning conversation. A delegated watcher returns the job identity and receipt location to its lead without copying session credentials.
+
 Identify the job, its owner, the authoritative result, and a fresh private
 directory for the watcher receipt and any local logs. Keep credentials, logs,
 and job details local.

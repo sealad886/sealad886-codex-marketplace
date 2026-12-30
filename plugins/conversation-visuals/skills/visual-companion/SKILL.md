@@ -23,6 +23,8 @@ usually need no visual.
 
 ## Inputs and evidence
 
+A coordination-only lead assigns the visual brief and sharing limits. The executor returns the asset, provenance, and any display gap for the lead to report.
+
 Identify the user's current intent, whether a visual was explicit or inferred,
 the active conversation preference, host-supported tools, latency and cost
 constraints, source freshness needs, accessibility needs, and whether workspace

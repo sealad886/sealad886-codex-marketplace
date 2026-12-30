@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "2d-game-design",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Design and playtest original 2D games with portable tools. Check browser builds and evaluate launch and monetization across game platforms.",
   "author": {
     "name": "Andrew M. Cox",

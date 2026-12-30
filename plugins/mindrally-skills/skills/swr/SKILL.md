@@ -8,13 +8,13 @@ description: "Use when implementing SWR data keys, conditional fetching, cache s
 ## When to invoke
 
 Use when implementing SWR data keys, conditional fetching, cache scope, optimistic mutations, pagination, or revalidation.
-Keep the requested change within the repository's conventions and authority.
 
 ## Inputs and evidence
 
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
 Inspect SWR version, cache provider boundaries, authentication context, fetcher error semantics, keys, and mutation behavior.
-Inspect installed versions, existing implementation, project instructions,
-and available checks before selecting APIs or changing dependencies.
+Check project instructions, local versions, existing code, and available tests.
 
 ## Workflow
 
@@ -28,8 +28,7 @@ for the project's installed major version before adapting an example.
 
 ## Outputs and handoff
 
-Deliver the scoped implementation or review with changed behavior, relevant
-configuration, verification results, and remaining runtime or version limits.
+Return behavior, paths, setup or migration, results, and gaps to the requester or lead.
 
 ## Completion evidence
 

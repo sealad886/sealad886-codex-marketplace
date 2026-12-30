@@ -2,7 +2,7 @@
 
 # Repository Consolidation
 
-Version **0.3.1**. One standalone skill for reconciling useful implemented work
+Version **0.3.2**. One standalone skill for reconciling useful implemented work
 onto the verified default branch and removing verified obsolete source through
 focused reviewed PRs in series.
 

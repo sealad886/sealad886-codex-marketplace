@@ -13,6 +13,8 @@ or explain MLX code on Apple Silicon.
 
 ## Inputs and evidence
 
+Assign runtime checks to an executor with authorized Apple Silicon host access. If the sandbox blocks MLX, report the skipped measurement and continue static review.
+
 Resolve the target repository or file, active workload, local Python/MLX
 environment, baseline command, correctness signal, and user authority.
 

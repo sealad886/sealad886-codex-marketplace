@@ -8,7 +8,7 @@ assignment, and the [runtime guide](runtime.md) only when using its local tools.
 
 ## Start with the assigned skill and remit
 
-Read the actual installed role skill and this file before substantive work.
+Read the installed role skill and this contract. Perform the assigned pass directly. Return gaps to the coordinator for reassignment when recursive delegation is restricted.
 Return a role-loading receipt containing:
 
 - `skill_id` and actual `skill_path` read;

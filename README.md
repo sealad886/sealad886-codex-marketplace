@@ -4,7 +4,7 @@
 [![HOL Plugin Scanner](https://github.com/sealad886/sealad886-codex-marketplace/actions/workflows/hol-plugin-scanner.yml/badge.svg)](https://github.com/sealad886/sealad886-codex-marketplace/actions/workflows/hol-plugin-scanner.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Tools for planning and shipping software, reviewing and consolidating Git work, simplifying code, researching the web, managing releases, watching long-running jobs, browsing the web with Camofox, working with visuals, and optimizing MLX on Apple Silicon. Install the plugins you need independently.
+Tools for planning and shipping software, reviewing and consolidating Git work, simplifying code, researching the web, managing releases, watching long-running jobs, working with visuals, and optimizing MLX on Apple Silicon. Install the plugins you need independently.
 
 Available as a plugin marketplace for **Codex**, **GitHub Copilot**, and **Claude Code**. All
 packages expose portable Agent Plugins 1.0 manifests, with Codex presentation
@@ -23,16 +23,8 @@ languages, frameworks, native and web applications, APIs, databases, AI,
 infrastructure, testing and engineering practices. Skills remain independently
 discoverable in Codex, GitHub Copilot, and Claude Code.
 
-**Version:** `0.1.1` · [Skill directory and usage](plugins/mindrally-skills/README.md)
+**Version:** `0.1.2` · [Skill directory and usage](plugins/mindrally-skills/README.md)
 · [Apache-2.0 provenance](plugins/mindrally-skills/NOTICE.md)
-
-### [Camofox Browser](plugins/camofox-mcp/README.md)
-
-[![Camofox Browser — Small fox. Big browser energy.](plugins/camofox-mcp/assets/readme-banner.svg)](plugins/camofox-mcp/README.md)
-
-Give agents a full headless browser with 46 MCP tools, managed server and browser setup, isolated sessions, screenshots, structured extraction, uploads, and downloads. Runs locally on macOS and Linux, or connects to an existing Camofox service.
-
-**Release:** `0.1.7` · [Setup and usage](plugins/camofox-mcp/README.md) · [Runtime source](https://github.com/sealad886/camofox-mcp)
 
 ### [Project Delivery](plugins/project-delivery/README.md)
 
@@ -40,7 +32,7 @@ Give agents a full headless browser with 46 MCP tools, managed server and browse
 
 Take work from requirements through implementation, testing, review, and release. Project Delivery adapts the workflow to the size and risk of the task, keeps decisions grounded in the repository, and tracks what has actually been verified.
 
-**Stable release:** `1.5.1` · [Guide and usage](plugins/project-delivery/README.md)
+**Stable release:** `1.5.2` · [Guide and usage](plugins/project-delivery/README.md)
 
 ### [Semantic Versioning](plugins/semantic-versioning/README.md)
 
@@ -48,7 +40,7 @@ Take work from requirements through implementation, testing, review, and release
 
 Keep version decisions aligned with code changes. Assess release impact, respect the project's existing version owner, and configure or verify release automation. Includes guidance across ten ecosystem families, read-only inspection tools, and GitHub Actions examples for common packaging workflows.
 
-**Release:** `0.1.2` · [Guide and examples](plugins/semantic-versioning/README.md)
+**Release:** `0.1.3` · [Guide and examples](plugins/semantic-versioning/README.md)
 
 ### [MLX Optimizer](plugins/mlx-optimizer/README.md)
 
@@ -56,7 +48,7 @@ Keep version decisions aligned with code changes. Assess release impact, respect
 
 Audit, benchmark, and optimize Python MLX code on Apple Silicon. Find performance bottlenecks, compare changes against measured baselines, and check numerical accuracy alongside speed and memory use.
 
-**Stable release:** `0.2.6` · [Guide and requirements](plugins/mlx-optimizer/README.md)
+**Stable release:** `0.2.7` · [Guide and requirements](plugins/mlx-optimizer/README.md)
 
 ### [Conversation Visuals](plugins/conversation-visuals/README.md)
 
@@ -64,13 +56,13 @@ Audit, benchmark, and optimize Python MLX code on Apple Silicon. Find performanc
 
 Bring useful images, diagrams, and generated visuals into supported Codex and ChatGPT conversations. Choose visuals that help explain the subject, with source attribution and clear disclosure of generated content.
 
-**Version:** `0.1.3` · [Guide and supported capabilities](plugins/conversation-visuals/README.md)
+**Version:** `0.1.4` · [Guide and supported capabilities](plugins/conversation-visuals/README.md)
 
 ### [Event-Driven Job Watcher](plugins/event-driven-job-watcher/README.md)
 
 Watch a build, test, or batch job through completion without polling. Save the result to a local receipt and optionally resume the originating Codex chat when the job ends.
 
-**Release:** `0.1.1` · [Setup and usage](plugins/event-driven-job-watcher/README.md)
+**Release:** `0.1.2` · [Setup and usage](plugins/event-driven-job-watcher/README.md)
 
 ### [Build Multi-target Tauri Apps](plugins/build-multi-target-tauri-apps/README.md)
 
@@ -78,7 +70,7 @@ Watch a build, test, or batch job through completion without polling. Save the r
 
 Build, debug, test and prepare Tauri 2 apps across Windows, Linux, macOS, iOS and Android. Eight skills cover architecture, frontend UX, native integration, IPC security, device QA, performance and distribution, grounded in dated primary-source research.
 
-**Initial package:** `0.1.0` · [Guide and target requirements](plugins/build-multi-target-tauri-apps/README.md)
+**Version:** `0.2.2` · [Guide and target requirements](plugins/build-multi-target-tauri-apps/README.md)
 
 ### [Iterating PR Bot Fixes](plugins/iterating-pr-bot-fixes/README.md)
 
@@ -86,7 +78,7 @@ Build, debug, test and prepare Tauri 2 apps across Windows, Linux, macOS, iOS an
 
 Drive a GitHub pull request through bounded review and fix rounds, diagnose failed checks, and refresh evidence after head, base, or merge-queue changes. Retain explicit reviewer outcomes, current-revision merge gates, and resumable cleanup.
 
-**Release:** `0.2.2` · [Guide and review workflow](plugins/iterating-pr-bot-fixes/README.md)
+**Release:** `0.2.3` · [Guide and review workflow](plugins/iterating-pr-bot-fixes/README.md)
 
 ### [Repository Consolidation](plugins/repo-consolidation/README.md)
 
@@ -94,7 +86,7 @@ Drive a GitHub pull request through bounded review and fix rounds, diagnose fail
 
 Reconcile useful outcomes from scattered branches, worktrees, stashes, and unfinished changes onto the verified default branch. Choose canonical implementations, adapt missing behavior, and prune verified obsolete code, artifacts and residue through focused PRs in series.
 
-**Release:** `0.3.1` · [Guide and reconciliation rules](plugins/repo-consolidation/README.md)
+**Release:** `0.3.2` · [Guide and reconciliation rules](plugins/repo-consolidation/README.md)
 
 ### [Conventional Commit](plugins/conventional-commit/README.md)
 
@@ -102,7 +94,7 @@ Reconcile useful outcomes from scattered branches, worktrees, stashes, and unfin
 
 Turn selected changes into coherent Conventional Commits whose types and scopes fit the behavior and repository automation. Includes a constrained staged-hunk procedure, excluded-work preservation, signing/hooks, and explicit cleanup controls.
 
-**Release:** `0.2.1` · [Guide and commit safety](plugins/conventional-commit/README.md)
+**Release:** `0.2.2` · [Guide and commit safety](plugins/conventional-commit/README.md)
 
 ### [Simplify Code](plugins/simplify-code/README.md)
 
@@ -110,7 +102,7 @@ Turn selected changes into coherent Conventional Commits whose types and scopes 
 
 Remove unnecessary layers, simplify state and control flow, and migrate proven callers to their canonical owner. Preserve required behavior, resource lifetimes, evaluation order, and unresolved dynamic or external consumers.
 
-**Release:** `0.2.1` · [Guide and refactoring examples](plugins/simplify-code/README.md)
+**Release:** `0.2.2` · [Guide and refactoring examples](plugins/simplify-code/README.md)
 
 ### [Adversarial Audit](plugins/adversarial-audit/README.md)
 
@@ -118,7 +110,7 @@ Remove unnecessary layers, simplify state and control flow, and migrate proven c
 
 Investigate system risks through reproducible evidence, bounded failure/recovery experiments, and independent or property-based comparisons. Keep finding validity separate from repair status and drive authorized fixes through verification.
 
-**Release:** `0.2.1` · [Guide and evidence ledger](plugins/adversarial-audit/README.md)
+**Release:** `0.2.2` · [Guide and evidence ledger](plugins/adversarial-audit/README.md)
 
 ### [Web Research](plugins/web-research/README.md)
 
@@ -126,13 +118,13 @@ Investigate system risks through reproducible evidence, bounded failure/recovery
 
 Research decisions with cited evidence, comparable quantities, and explicit uncertainty. Compare options and sensitivity, refresh an existing brief claim by claim, and check quantitative claims while separating reported figures from calculations.
 
-**Release:** `0.2.1` · [Guide and source evaluation](plugins/web-research/README.md)
+**Release:** `0.2.2` · [Guide and source evaluation](plugins/web-research/README.md)
 
 ### [2D Game Design](plugins/2d-game-design/README.md)
 
 Design and playtest original 2D games. Compare playtest trials, inspect browser exports, and preview games in a resizable iframe. Prepare for CrazyGames Basic or Full Launch and compare monetization on Poki, GameDistribution, itch.io, and Steam.
 
-**Version:** `0.2.0` · [Design tenets, tools, and launch guides](plugins/2d-game-design/README.md)
+**Version:** `0.2.1` · [Design tenets, tools, and launch guides](plugins/2d-game-design/README.md)
 
 ### [Worktree Activity](plugins/worktree-activity/README.md)
 
@@ -145,7 +137,7 @@ Ownership remains until that root verifies completion or reconciles explicit
 user-authorized cancellation. Includes a local registry helper and versioned
 schema; supports multiple owners in one checkout.
 
-**Release:** `0.2.0` · **Codex only** · [Setup and activation](plugins/worktree-activity/README.md)
+**Release:** `0.2.1` · **Codex only** · [Setup and activation](plugins/worktree-activity/README.md)
 
 ### [Repository Guidance](plugins/repository-guidance/README.md)
 
@@ -155,7 +147,7 @@ Create or audit repository-specific agent instructions using evidence from the
 target checkout. Adapt engineering conventions to its actual package boundaries,
 state ownership, contracts, verification commands, and delivery policies.
 
-**Release:** `0.1.1` · [Guide and adaptation method](plugins/repository-guidance/README.md)
+**Release:** `0.1.2` · [Guide and adaptation method](plugins/repository-guidance/README.md)
 
 ### [Local Translation](plugins/local-translation/README.md)
 
@@ -171,7 +163,7 @@ guide the roles in preparing native inputs through progressive disclosure. Sessi
 temporary, and reviewed workbench candidates return to the caller. Native plugin settings open a bundled
 configuration modal for connecting an existing Index-Translate runner.
 
-**Version:** `0.6.1` · [Role directory and setup](plugins/local-translation/README.md)
+**Version:** `0.6.2` · [Role directory and setup](plugins/local-translation/README.md)
 
 ## Install
 
@@ -205,7 +197,6 @@ codex plugin add adversarial-audit@sealad886-codex-marketplace
 codex plugin add web-research@sealad886-codex-marketplace
 codex plugin add worktree-activity@sealad886-codex-marketplace
 codex plugin add repository-guidance@sealad886-codex-marketplace
-codex plugin add camofox-mcp@sealad886-codex-marketplace
 codex plugin add local-translation@sealad886-codex-marketplace
 codex plugin add mindrally-skills@sealad886-codex-marketplace
 ```
@@ -275,15 +266,8 @@ Host features remain client-specific. Claude Code does not supply Codex panels,
 ChatGPT media presentation, or native Codex plugin settings. Conversation Visuals
 uses available local artifacts or connected tools; Local Translation uses its
 file/environment configuration path when the native settings modal is absent.
-Camofox installs its matching npm client on the first MCP connection. Browser
-setup is a separate step. Event-Driven Job Watcher's automatic
+Event-Driven Job Watcher's automatic
 chat resumption requires the Codex queue CLI.
-
-### Retired plugins
-
-The custom iCloud Mail plugin has been retired from the active catalogs. Use
-the official iCloud Mail integration in ChatGPT. The [custom plugin source](plugins/icloud-mail/README.md)
-and historical marketplace snapshots remain available.
 
 ## Contributing and validation
 

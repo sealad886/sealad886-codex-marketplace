@@ -11,8 +11,9 @@ Use for extending Odoo models, computed fields, constraints, XML views, controll
 
 ## Inputs and evidence
 
-Inspect exact Odoo edition/version, addons dependencies/manifest, model ownership, view syntax, ACLs/record rules and test database. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect exact Odoo edition/version, addons dependencies/manifest, model ownership, view syntax, ACLs/record rules and test database. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

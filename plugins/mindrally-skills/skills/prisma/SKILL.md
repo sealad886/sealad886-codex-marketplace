@@ -11,8 +11,9 @@ Use for implementing Prisma schemas, typed queries, transactions, pagination, or
 
 ## Inputs and evidence
 
-Inspect Prisma/client generator versions, database provider/driver, schema constraints, generated output, connection lifetime and access policies. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect Prisma/client generator versions, database provider/driver, schema constraints, generated output, connection lifetime and access policies. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

@@ -2,7 +2,7 @@
 
 Created 8 November 2026 with the built-in `image_gen` tool. The 14 new banners extend each plugin’s existing marketplace palette and icon motifs. Generated PNGs were reduced with native macOS `sips -Z 1536` to 1536 × 512 pixels; original marketplace icons and logos remain unchanged.
 
-Local Translation retains its existing [banner and prompt record](2026-10-28-local-translation.md). Camofox retains its existing `assets/readme-banner.svg`; this change links that artwork from its README without changing the artwork.
+Local Translation retains its existing [banner and prompt record](2026-10-28-local-translation.md).
 
 The following are the actual generation prompts. The built-in tool determines its output dimensions; final images were inspected for title/subtitle accuracy, margins, contrast and correspondence with the existing identity.
 
@@ -14,7 +14,6 @@ The following are the actual generation prompts. The built-in tool determines it
 | [Conversation Visuals](../../plugins/conversation-visuals/README.md) | ![Conversation Visuals](../../plugins/conversation-visuals/assets/readme-banner.png) |
 | [MLX Optimizer](../../plugins/mlx-optimizer/README.md) | ![MLX Optimizer](../../plugins/mlx-optimizer/assets/readme-banner.png) |
 | [Semantic Versioning](../../plugins/semantic-versioning/README.md) | ![Semantic Versioning](../../plugins/semantic-versioning/assets/readme-banner.png) |
-| [iCloud Mail](../../plugins/icloud-mail/README.md) | ![iCloud Mail](../../plugins/icloud-mail/assets/readme-banner.png) |
 | [Build Multi-target Tauri Apps](../../plugins/build-multi-target-tauri-apps/README.md) | ![Build Multi-target Tauri Apps](../../plugins/build-multi-target-tauri-apps/assets/readme-banner.png) |
 | [Iterating PR Bot Fixes](../../plugins/iterating-pr-bot-fixes/README.md) | ![Iterating PR Bot Fixes](../../plugins/iterating-pr-bot-fixes/assets/readme-banner.png) |
 | [Repository Consolidation](../../plugins/repo-consolidation/README.md) | ![Repository Consolidation](../../plugins/repo-consolidation/assets/readme-banner.png) |
@@ -23,7 +22,6 @@ The following are the actual generation prompts. The built-in tool determines it
 | [Adversarial Audit](../../plugins/adversarial-audit/README.md) | ![Adversarial Audit](../../plugins/adversarial-audit/assets/readme-banner.png) |
 | [Web Research](../../plugins/web-research/README.md) | ![Web Research](../../plugins/web-research/assets/readme-banner.png) |
 | [Repository Guidance](../../plugins/repository-guidance/README.md) | ![Repository Guidance](../../plugins/repository-guidance/assets/readme-banner.png) |
-| [Camofox Browser](../../plugins/camofox-mcp/README.md) | ![Camofox Browser](../../plugins/camofox-mcp/assets/readme-banner.svg) |
 | [Local Translation](../../plugins/local-translation/README.md) | ![Local Translation](../../plugins/local-translation/assets/banner.png) |
 | [Mindrally Skills](../../plugins/mindrally-skills/README.md) | ![Mindrally Skills](../../plugins/mindrally-skills/assets/readme-banner.png) |
 
@@ -64,14 +62,6 @@ Final file: `plugins/conversation-visuals/assets/readme-banner.png`
 
 ```text
 Use case: ads-marketing. Asset type: final README top banner for a professional developer plugin. Output a single opaque horizontal image, exactly 1536 by 512 pixels (3:1). Sophisticated flat editorial vector-like artwork with precise geometry, crisp sans-serif typography, understated subtle tonal background, generous margins of at least 65 pixels. One coherent image, not a mockup. Left 54 percent is title and one subtitle; right 46 percent is purposeful functional illustration. Strong hierarchy, calm competence, polished professional visual identity. No neon, glossy 3D, photo, mascots, gibberish code, fake dashboards, dates, version numbers, certifications, external logos or watermarks. Render only the exact supplied title and subtitle, with no other text. Existing original brand palette: violet #5B43D6, white, golden sun #F6B73C, green #32A88B. Existing icon is a white speech bubble containing a golden circular sun and green geometric mountains. Preserve this visual identity and extend the speech-picture motif into an elegant arrangement of overlapping visual explanation panels: a large white speech-picture bubble, small minimalist branching diagram panel, and visual landscape panel. No generic AI art. Use a deep violet backdrop with slightly lighter violet tonal geometry and restrained gold/green details. Exact title: "Conversation Visuals" on two balanced lines if needed. Exact subtitle: "Make ideas easier to understand."
-```
-
-## icloud-mail
-
-Final file: `plugins/icloud-mail/assets/readme-banner.png`
-
-```text
-Use case: ads-marketing. Asset type: final README top banner for a professional developer plugin. Output one opaque wide horizontal image, 1536 by 512 pixels, 3:1 aspect ratio. Sophisticated restrained flat editorial vector-like artwork with precise geometry, crisp sans-serif typography, subtle tonal background, generous margins of at least 65 pixels. One coherent image, not a mockup. Left 54 percent is title and one subtitle; right 46 percent is purposeful functional illustration. Strong hierarchy, calm competence, polished professional visual identity. No neon, glossy 3D, photorealism, mascots, gibberish code, fake dashboards, dates, version numbers, certifications, external logos or watermarks. Render only exact supplied title and subtitle, with no other text. Existing original icon: bright sky-blue rounded square with a white cloud behind a white envelope; envelope blue outline and downward V flap. Original palette deep navy #09285B, bright sky #1687F8, cyan #63D4FF, white and pale blue. Extend this visual vocabulary into an elegant central cloud-and-envelope illustration at right, with a few orderly envelope/document cards arranged through fine connecting lines suggesting an organized connected mailbox. Keep it calm and professional, no badge counts or fake UI. Deep navy tonal backdrop with subtle wide arcs, crisp white title, pale blue subtitle, restrained cyan accents. Exact title: "iCloud Mail". Exact subtitle: "Your mailbox, thoughtfully connected."
 ```
 
 ## iterating-pr-bot-fixes

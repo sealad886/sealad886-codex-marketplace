@@ -11,8 +11,9 @@ Use for evaluating AI responses or supplied action traces with evidence-based ru
 
 ## Inputs and evidence
 
-Inspect the original task, candidate output, allowed actions, supplied trace/evidence, and evaluation rubric. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect the original task, candidate output, allowed actions, supplied trace/evidence, and evaluation rubric. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

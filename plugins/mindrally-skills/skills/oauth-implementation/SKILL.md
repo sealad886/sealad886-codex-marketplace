@@ -11,8 +11,9 @@ Use for implementing OAuth authorization-code and PKCE flows, OIDC sign-in, toke
 
 ## Inputs and evidence
 
-Inspect provider discovery/profile, client type, redirect registration, library version, state/nonce/PKCE handling and token audience/storage policy. Inspect the installed versions and repository conventions before
-choosing APIs or adding dependencies.
+Coordination-only leads delegate. Executors check local rules and diffs, preserving staging and unrelated work.
+
+Inspect provider discovery/profile, client type, redirect registration, library version, state/nonce/PKCE handling and token audience/storage policy. Check local conventions before adding dependencies.
 
 ## Workflow
 
@@ -26,8 +27,7 @@ relevant patterns, APIs, or failure checks; load only the sections needed.
 
 ## Outputs and handoff
 
-Report the changed behavior, affected interfaces, validation results, and any
-version or environment limitations. Keep operational commands reviewable.
+Return behavior, interfaces, checks, and environment limits. Keep operational commands reviewable.
 
 ## Completion evidence
 

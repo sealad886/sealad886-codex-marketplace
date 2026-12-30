@@ -2,7 +2,7 @@
 
 # Iterating PR Bot Fixes
 
-Version **0.2.2**. One standalone skill for taking an identified GitHub pull
+Version **0.2.3**. One standalone skill for taking an identified GitHub pull
 request through bounded review, scoped repairs, verified integration, and
 eligible task cleanup.
 

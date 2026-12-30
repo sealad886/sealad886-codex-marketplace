@@ -4,7 +4,7 @@
 
 Build, debug, test and prepare Tauri 2 apps for Windows, Linux, macOS, iOS and Android. Share frontend/domain behavior while checking native permissions, plugins, WebView differences and platform evidence. Optional browser deployment has explicit native-feature replacements or unavailable states.
 
-Current package version: **0.2.1**. Marketplace package; publication is gated by PR review and CI, while native consumer acceptance requires separate target evidence. This original synthesis adapts capabilities from Build iOS Apps, Build Web Apps, Build macOS Apps and Test Android Apps. It does not copy their skill text or require them to be installed. [Original adaptation and research ledger](skills/.shared/research.md). The [2026-10-31 performance refresh](skills/.shared/performance/research.md) adds mobile-first responsiveness, battery, thermal and memory guidance from current primary sources.
+Current package version: **0.2.2**. Marketplace package; publication is gated by PR review and CI, while native consumer acceptance requires separate target evidence. This original synthesis adapts capabilities from Build iOS Apps, Build Web Apps, Build macOS Apps and Test Android Apps. It does not copy their skill text or require them to be installed. [Original adaptation and research ledger](skills/.shared/research.md). The [2026-10-31 performance refresh](skills/.shared/performance/research.md) adds mobile-first responsiveness, battery, thermal and memory guidance from current primary sources.
 
 ## Claude Code installation
 

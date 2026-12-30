@@ -24,6 +24,8 @@ review services, and unrelated issues or metadata remain outside this grant.
 
 ## Inputs and evidence
 
+Keep one executor responsible for the PR head across rounds. Return the reviewed SHA, open blockers, and verified merge state to the coordinating lead.
+
 Identify the repository/common Git directory, authorized remote and push URL,
 destination branch, task branch, PR head repository/ref/SHA, mode, and round
 budget. Inspect status, index, worktrees, current PR metadata, existing requests,

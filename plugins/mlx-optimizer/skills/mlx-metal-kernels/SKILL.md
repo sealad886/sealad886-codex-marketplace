@@ -13,6 +13,8 @@ user explicitly asks about Metal capture, custom kernels, or native extensions.
 
 ## Inputs and evidence
 
+Assign runtime checks to an executor with authorized Apple Silicon host access. If the sandbox blocks MLX, report the skipped measurement and continue static review.
+
 Before any Python execution, use the target repo's `.venv`. Never install
 Python packages globally. Require an exact workload, representative shapes and
 dtypes, current profiling evidence, correctness checks, and these references:

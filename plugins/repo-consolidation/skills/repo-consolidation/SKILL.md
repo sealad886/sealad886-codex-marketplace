@@ -33,6 +33,8 @@ publication, deployment, and unrelated repositories remain outside this grant.
 
 ## Inputs and evidence
 
+Assign one writer per overlapping branch set. Inspect the existing checkout before editing and return preservation decisions and verified tips to the lead.
+
 Identify root/common Git directory, mode and exclusions, actual integration and
 push remote, live default branch, pinned destination SHA, instructions, provider
 capabilities/rules, existing PRs, owner/activity evidence, and environments.
